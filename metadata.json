@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Tracker",
+  "description": "Comprehensive fitness tracking app with real-time stats, activity logging, historical charts, goals, streak tracking, water intake, BMI calculator, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
